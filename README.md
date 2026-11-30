@@ -1,6 +1,6 @@
 # OpenCV 学习练习题与示例代码
 
-> 作者：巫伟鑫
+> 作者：lanyunayue
 > 开始时间：2024年11月
 > 最后更新：2025年4月
 > 状态：持续更新中 🚧
@@ -204,7 +204,7 @@ python 03_feature_detection/corners.py
 
 ## 关于作者
 
-巫伟鑫 | 深圳信息职业技术大学 | 智能网联汽车工程技术（鸿蒙班）
+lanyunayue
 
 📧 wwxwuweixin@qq.com | 🌐 github.com/lanyunayue
 
